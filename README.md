@@ -1,5 +1,7 @@
-# Andrzej Mazur
+# ECO-SYS C++ Native Toolchain
 
-![ Andrzej Mazur ](https://github.com/end3r.png?size=200)
+**Domain:** Languages and application stacks
 
-GitHub profile: https://github.com/end3r
+**Project concept:** Explore interoperable patterns and adapters across language, framework, and application toolchains.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
