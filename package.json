@@ -1,5 +1,5 @@
 {
-  "name": "eco-cpp-native-toolchain",
+  "name": "@eco/cpp-native-toolchain",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
